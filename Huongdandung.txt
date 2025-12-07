@@ -1,0 +1,63 @@
+# Mini Zalo Chat
+
+Ứng dụng chat realtime đơn giản giống Zalo, chạy được trên máy tính và điện thoại trong cùng mạng WiFi.
+
+## 🚀 Cài đặt
+
+### 1. Cài Node.js
+- Tải Node.js bản mới tại: https://nodejs.org
+- Kiểm tra cài đặt:
+  ```bash
+  node -v
+  npm -v
+2. Clone hoặc copy dự án này
+Giả sử để trong thư mục C:\Project\mini-zalo
+
+Cấu trúc thư mục:
+
+bash
+Copy code
+mini-zalo/
+ ├── server.js      # Server WebSocket
+ ├── client.html    # Giao diện chat
+ └── README.md      # File hướng dẫn
+3. Cài http-server để chạy giao diện web
+bash
+Copy code
+npm install -g http-server
+▶️ Chạy ứng dụng
+1. Mở 1 terminal, chạy WebSocket server
+bash
+Copy code
+cd mini-zalo
+node server.js
+Nó sẽ in ra:
+
+less
+Copy code
+WebSocket server chạy tại ws://localhost:3001
+2. Mở 1 terminal khác, chạy web server
+bash
+Copy code
+http-server .
+Nó sẽ báo địa chỉ kiểu:
+
+nginx
+Copy code
+Available on:
+  http://127.0.0.1:8080
+  http://192.168.xx.xx:8080
+3. Truy cập giao diện chat
+Trên laptop: mở http://127.0.0.1:8080/client.html
+
+Trên điện thoại (cùng WiFi): mở http://192.168.xx.xx:8080/client.html
+(địa chỉ 192.168.xx.xx lấy từ bước trên)
+
+4. Sử dụng
+Nhập Phòng (ví dụ: test)
+
+Nhập Biệt danh (tên bạn)
+
+Nhấn Kết nối
+
+Gõ tin nhắn và gửi → các thiết bị cùng phòng sẽ nhận được ngay lập tức.
